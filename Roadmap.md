@@ -10,14 +10,6 @@ Below is a list of projected functionality to ship with each major release. This
  * Dropdown -> Menu
  * Slider -> Carousel
 
-### v0.8.9
-* New Components
- * Datatable
-* Refactor
- * Dialogs
-* Name changes
- * Modal -> Dialog
-
 ### v0.9.0
 * New Components
  * Picker (date/time)
@@ -28,3 +20,11 @@ Below is a list of projected functionality to ship with each major release. This
  * All input components (text, radio, checkbox, select)
 * Testing
  * Integrating unit testing
+
+### v0.9.1
+* New Components
+ * Datatable
+* Refactor
+ * Dialogs
+* Name changes
+ * Modal -> Dialog
