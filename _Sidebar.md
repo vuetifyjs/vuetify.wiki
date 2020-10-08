@@ -1,2 +1,3 @@
 - [Home](https://github.com/vuetifyjs/vuetify/wiki)
 - [Components](https://github.com/vuetifyjs/vuetify/wiki/components)
+  - [v-card](https://github.com/vuetifyjs/vuetify/wiki/v-card)
