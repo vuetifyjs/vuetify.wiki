@@ -2,4 +2,6 @@
 
 # Table of Contents
 
+- [Components](https://github.com/vuetifyjs/vuetify/wiki/components)
+
 More to follow..
