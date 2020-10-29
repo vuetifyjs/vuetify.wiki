@@ -4,7 +4,7 @@
   - [v-card](https://github.com/vuetifyjs/vuetify/wiki/v-card)
 - [Coding Guidelines](https://github.com/vuetifyjs/vuetify/wiki/coding-guidelines)
   - [General](https://github.com/vuetifyjs/vuetify/wiki/general)
-  - [Components](https://github.com/vuetifyjs/vuetify/wiki/components)
+  - [Components](https://github.com/vuetifyjs/vuetify/wiki/components-guidelines)
   - [Composables](https://github.com/vuetifyjs/vuetify/wiki/composables)
   - [Directives](https://github.com/vuetifyjs/vuetify/wiki/directives)
   - [Styles](https://github.com/vuetifyjs/vuetify/wiki/styles)
