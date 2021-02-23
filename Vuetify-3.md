@@ -2,7 +2,6 @@
 
 # Table of Contents
 
-- [Components](https://github.com/vuetifyjs/vuetify/wiki/components)
 - [Codings Guidelines](https://github.com/vuetifyjs/vuetify/wiki/coding-guidelines)
 
 
