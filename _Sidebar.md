@@ -1,5 +1,4 @@
 - [Home](https://github.com/vuetifyjs/vuetify/wiki)
-- [Components](https://github.com/vuetifyjs/vuetify/wiki/components)
 - [Coding Guidelines](https://github.com/vuetifyjs/vuetify/wiki/coding-guidelines)
   - [General](https://github.com/vuetifyjs/vuetify/wiki/general)
   - [Components](https://github.com/vuetifyjs/vuetify/wiki/components-guidelines)
